@@ -1,0 +1,15 @@
+{
+  "name": "roboflow-workflow-cli",
+  "private": true,
+  "description": "Skrip npm sebagai alternatif Makefile di Windows (venv harus aktif).",
+  "scripts": {
+    "install-deps": "python -m pip install -U pip && python -m pip install -r requirements.txt",
+    "image": "python -m roboflow_app image",
+    "webcam": "python -m roboflow_app webcam",
+    "video": "python -m roboflow_app video",
+    "rtsp": "python -m roboflow_app rtsp",
+    "export-yolo": "python -m roboflow_app export-yolo images",
+    "export-yolo-resume": "python -m roboflow_app export-yolo images --skip-existing",
+    "ui": "python -m streamlit run streamlit_app.py"
+  }
+}

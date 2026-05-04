@@ -1,0 +1,48 @@
+# Lingkungan & rahasia
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.venv_old_bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Alat dev / tes
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+images/
+
+# Streamlit (jangan commit secrets lokal)
+.streamlit/secrets.toml
+
+# Output proyek (video, dataset ekspor, dll.)
+output/
+*.mp4
+output.mp4
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

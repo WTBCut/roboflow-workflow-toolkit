@@ -1,0 +1,7 @@
+# Sinkron dengan pyproject.toml — gunakan: pip install -r requirements.txt
+inference-sdk[webrtc]==1.2.3
+opencv-python>=4.8,<4.11
+python-dotenv>=1.0
+typer>=0.12
+streamlit>=1.30
+pyyaml>=6.0

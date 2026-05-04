@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboflow-workflow-cli"
+version = "0.1.0"
+description = "CLI dan UI sederhana untuk menjalankan workflow Roboflow (HTTP + WebRTC)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "inference-sdk[webrtc]==1.2.3",
+    "opencv-python>=4.8,<4.11",
+    "python-dotenv>=1.0",
+    "typer>=0.12",
+    "streamlit>=1.30",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["roboflow_app*"]
